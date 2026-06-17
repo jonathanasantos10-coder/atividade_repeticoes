@@ -3,36 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Questão 03</title>
+    <title>Questão 04</title>
 
     <script src="js/script_questao04.js" defer></script>
 </head>
 <body>
     <div id="geral">
-        <h3>4.	REntrar com um nome, idade e sexo de 20 pessoas. Imprimir:
-a. Quantas pessoas tem idade inferior a 18;
-b. Quantas pessoas acima de 65;
-c. Total de pessoa cuja a idade esteja entre 18 e menor que 65
-anos;
-d. Quantas pessoas do sexo feminino e Masculino. </h3>
-
-    <form id="form" class="form">
+        <h3> Resolução da questão 4 e 5. </h3>
+<p>4. Entrar com um nome, idade e sexo de 20 pessoas. Imprimir:
+    a. Quantas pessoas tem idade inferior a 18;
+    b. Quantas pessoas acima de 65;
+    c. Total de pessoa cuja a idade esteja entre 18 e menor que 65
+    anos;
+    d. Quantas pessoas do sexo feminino e Masculino. </p>
+   <p> 5. Elabora um algoritmo em que seja possível realizar uma pesquisa
+    com vários habitantes de uma região. OS dados a serem coletados
+    são: idade, sexo (M/F) e renda. Faça um algoritmo que
+    informe:
+    a. Quantas pessoas foram digitadas;
+    b. A média de salário do sexo Masculino;
+    c. Quantidade de mulheres com renda entre a R$ 1000.00 e R$
+    3000.00.
+    d. Percentual de pessoas do sexo Masculino e Feminino com
+    salário maior ou igual a R$ 2000.00</p>
+    <h3> Este formulário ira pegar dados pertinentes a ambas as questões e mostrar um resultado ao final.</h3>
+    <form id="form" class="form" >
         <div id="pessoas">
             <h4>Insira os dados requeridos.</h4>
         <label> Nome 
-        <input type="text" name="nome" id="nome">
+        <input type="text" name="nome" id="nome"> </input> 
         </label>
 
         <label> Idade
-        <input type="number" name="idade" id="idade">
+        <input type="number" name="idade" id="idade"> </input> 
         </label>
 
         <label> Sexo
-        <input type="text" name="sexo" id="sexo">
+       <select id="sexo"> 
+       <option> Feminino </option>
+       <option> Masculino </option> 
+       </select>
         </label>
 
         <label> Renda
-        <input type="number" name="renda" id="renda">
+        <input type="number" name="renda" id="renda"> </input> 
         </label>
 
         <button type="submit" name="submit" id="submit"> Enviar </button> 
@@ -40,9 +54,13 @@ d. Quantas pessoas do sexo feminino e Masculino. </h3>
     </div>
     </form>
 
-    <div id="resultado" ></div>
+    
     </div>
     
+    <div id="resultado" >
+
+    </div>
+
 </body>
 </html>
 
