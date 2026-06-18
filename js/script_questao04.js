@@ -16,7 +16,7 @@ formDados.addEventListener('submit', (evt) => {
     const sexoPessoa = sexo.value // nem pra seletor.
     const rendaPessoa = Number(renda.value)
 
-    pessoas.push({ //aqui o formulário bota informação no array que criei la em cima^
+    pessoas.push({ //aqui o formulário bota informação no array que criei la em cima com as variáveis que eu declarei acima
         nome: nomePessoa,
         idade: idadePessoa,
         sexo: sexoPessoa,
